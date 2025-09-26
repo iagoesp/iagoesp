@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there 👋, I'm Iago
 
-<!--
-**iagoesp/iagoesp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🌱 I’m currently learning **Big Data, Artificial Intelligence (AI), and Large Language Models (LLMs)**
 
-Here are some ideas to get you started:
+## 🎓 Academic Background
+- 🎓 **Master’s Degree in Computer Science** (2025 – Present)  
+    [Federal University of Bahia (UFBA)](https://www.pgcomp.ufba.br)
+- 🎓 **Bachelor’s Degree in Computer Science** (2015 – 2024)  
+  [Federal University of Bahia (UFBA)](https://www.pgcomp.ufba.br)
+  
+## 🛠️ Languages and Tools
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=fff)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=000)
+![Ruby on Rails](https://img.shields.io/badge/-Rails-D30001?logo=ruby-on-rails&logoColor=fff)
+![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=000)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 GitHub Stats
+![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=iagoesp&show_icons=true&theme=radical)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=iagoesp&layout=compact&theme=radical)
+
+## 🌐 Connect With Me
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=fff)](https://www.linkedin.com/in/iagoesp/)
